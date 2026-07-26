@@ -1,0 +1,1242 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediCare+ | Smart Healthcare Platform</title>
+    <link rel="stylesheet" href="./dist/output.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+
+<body class="bg-slate-50 text-slate-900 font-[Outfit]">
+
+
+<!----navbar------>
+
+<header class="fixed top-0 left-0 w-full z-50 
+bg-white/80 backdrop-blur-md 
+border-b border-slate-200">
+
+
+<nav class="relative max-w-7xl mx-auto 
+flex items-center justify-between 
+px-6 py-5">
+
+
+
+<!-------logo------->
+
+<a href="#" 
+class="flex items-center gap-3 text-2xl font-bold text-teal-700">
+
+<div class="w-10 h-10 rounded-full 
+bg-teal-100 flex items-center justify-center
+transition duration-300
+hover:scale-110 hover:rotate-6">
+
+
+<i class="fa-solid fa-heart-pulse 
+text-teal-600"></i>
+
+
+</div>
+
+
+MediCare+
+
+
+</a>
+
+
+
+
+
+
+<!-------desktop menu-------->
+
+<ul class="hidden md:flex items-center gap-8 
+text-slate-600 font-medium">
+
+
+<li>
+<a href="#" 
+class="hover:text-teal-600 transition">
+
+Home
+
+</a>
+</li>
+
+
+
+<li>
+<a href="#features" 
+class="hover:text-teal-600 transition">
+
+Services
+
+</a>
+</li>
+
+
+
+<li>
+<a href="#doctors" 
+class="hover:text-teal-600 transition">
+
+Doctors
+
+</a>
+</li>
+
+
+
+<li>
+<a href="#pricing" 
+class="hover:text-teal-600 transition">
+
+Insurance
+
+</a>
+</li>
+
+
+
+<li>
+<a href="#contact" 
+class="hover:text-teal-600 transition">
+
+Contact
+
+</a>
+</li>
+
+
+
+</ul>
+
+
+
+
+
+
+
+<!-----desktop btn------->
+
+<div class="hidden md:flex items-center gap-4">
+
+
+<button class="px-5 py-2.5 rounded-full 
+border border-teal-600 text-teal-700
+hover:bg-teal-50 transition">
+
+
+Login
+
+
+</button>
+
+
+
+
+
+<button class="px-6 py-3 rounded-full 
+bg-teal-600 text-white
+hover:bg-teal-700 
+hover:scale-105
+hover:-translate-y-1
+transition duration-300 ease-in-out
+shadow-lg shadow-teal-600/20">
+
+
+Start Free Trial
+
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!--mobile toggle------>
+
+<input type="checkbox" 
+id="menu-toggle"
+class="peer hidden">
+
+
+
+
+
+<label for="menu-toggle"
+class="md:hidden text-2xl 
+text-teal-700 cursor-pointer">
+
+
+<i class="fa-solid fa-bars"></i>
+
+
+</label>
+
+
+
+
+
+
+
+<!-- Mobile Menu -->
+
+<div class="hidden peer-checked:block
+absolute top-full left-0 w-full
+bg-white shadow-xl rounded-b-3xl
+p-6 md:hidden">
+
+
+
+
+
+<ul class="space-y-5 
+text-slate-700 font-medium">
+
+
+<li>
+
+<a href="#" 
+class="hover:text-teal-600 transition">
+
+Home
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="#features"
+class="hover:text-teal-600 transition">
+
+Services
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="#doctors"
+class="hover:text-teal-600 transition">
+
+Doctors
+
+</a>
+
+</li>
+
+
+
+
+<li>
+
+<a href="#pricing"
+class="hover:text-teal-600 transition">
+
+Insurance
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="#contact"
+class="hover:text-teal-600 transition">
+
+Contact
+
+</a>
+
+</li>
+
+
+</ul>
+
+
+
+
+
+
+<div class="mt-6 space-y-3">
+
+
+
+<button class="w-full py-3 rounded-full
+border border-teal-600
+text-teal-700">
+
+
+Login
+
+
+</button>
+
+
+
+
+
+<button class="w-full py-3 rounded-full
+bg-teal-600 text-white">
+
+
+Book Appointment
+
+
+</button>
+
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+
+
+</nav>
+
+
+</header>
+
+
+
+
+
+<!-------hero--------->
+
+
+<section class="pt-32 pb-20">
+
+
+<div class="max-w-7xl mx-auto px-6 
+grid lg:grid-cols-2 gap-12 items-center">
+
+
+<!-- Left Content -->
+
+
+<div>
+
+
+<span class="inline-block px-4 py-2 rounded-full 
+bg-teal-100 text-teal-700 font-medium mb-6
+animate-pulse">
+
+    Trusted Healthcare Platform
+
+</span>
+
+
+
+<h1 class="text-5xl md:text-6xl font-bold 
+leading-tight text-slate-900">
+
+
+Your Health,
+<span class="text-teal-600">
+Our Priority.
+</span>
+
+
+</h1>
+
+
+
+<p class="mt-6 text-lg text-slate-600 
+max-w-xl leading-relaxed">
+
+
+Connect with trusted doctors, manage appointments,
+and access modern healthcare services anytime,
+anywhere.
+
+
+</p>
+
+
+
+<!-- CTA Buttons -->
+
+
+<div class="mt-8 flex flex-wrap gap-4">
+
+
+<button class="px-8 py-4 rounded-full 
+bg-teal-600 text-white font-semibold
+hover:bg-teal-700 transition
+shadow-lg shadow-teal-600/20">
+
+
+Book Appointment
+
+
+</button>
+
+
+
+<button class="px-8 py-4 rounded-full 
+border border-slate-300 
+hover:border-teal-600 
+hover:text-teal-600 transition">
+
+
+Explore Doctors
+
+
+</button>
+
+
+
+</div>
+
+
+
+
+<!-- Statistics -->
+
+
+<div class="mt-12 grid grid-cols-3 gap-6">
+
+
+<div>
+
+<h3 class="text-3xl font-bold text-teal-600">
+50K+
+</h3>
+
+<p class="text-slate-500 text-sm">
+Patients Served
+</p>
+
+</div>
+
+
+
+<div>
+
+<h3 class="text-3xl font-bold text-teal-600">
+120+
+</h3>
+
+<p class="text-slate-500 text-sm">
+Certified Doctors
+</p>
+
+</div>
+
+
+
+<div>
+
+<h3 class="text-3xl font-bold text-teal-600">
+24/7
+</h3>
+
+<p class="text-slate-500 text-sm">
+Medical Support
+</p>
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<!-- Right Image -->
+
+
+<div class="relative">
+
+
+<div class="absolute inset-0 bg-teal-200 
+rounded-full blur-3xl opacity-30">
+</div>
+
+
+
+<!------ Dashboard ------>
+<div class="relative flex justify-center">
+    <div class="absolute w-96 h-96 bg-teal-200 rounded-full blur-3xl opacity-30"></div>
+
+    <div class="relative bg-white w-full max-w-lg rounded-3xl shadow-2xl border border-slate-100 p-6 transition duration-500 hover:-translate-y-2 hover:shadow-teal-200">
+
+        <!-- Dashboard Header -->
+        <div class="flex justify-between items-center mb-6">
+            <div>
+                <p class="text-sm text-slate-500">MediCare+ Platform</p>
+                <h2 class="text-2xl font-bold text-slate-800">Health Dashboard</h2>
+            </div>
+            <div class="w-12 h-12 rounded-xl bg-teal-100 flex items-center justify-center">
+                <i class="fa-solid fa-chart-line text-teal-600 text-xl"></i>
+            </div>
+        </div>
+
+        <!-- Stats Cards -->
+        <div class="grid grid-cols-2 gap-4 mb-6">
+            <div class="bg-teal-50 rounded-2xl p-4 transition duration-300 hover:-translate-y-2 hover:shadow-lg">
+                <i class="fa-solid fa-users text-teal-600"></i>
+                <h3 class="text-2xl font-bold mt-3">50,000+</h3>
+                <p class="text-sm text-slate-500">Active Patients</p>
+            </div>
+            <div class="bg-teal-50 rounded-2xl p-4 transition duration-300 hover:-translate-y-2 hover:shadow-lg">
+                <i class="fa-solid fa-user-doctor text-blue-600"></i>
+                <h3 class="text-2xl font-bold mt-3">120+</h3>
+                <p class="text-sm text-slate-500">Healthcare Providers</p>
+            </div>
+        </div>
+
+        <!-- Analytics Section -->
+        <div class="bg-slate-50 rounded-2xl p-5">
+            <div class="flex justify-between mb-4">
+                <h3 class="font-semibold">Health Analytics</h3>
+                <span class="text-teal-600 text-sm animate-pulse">Live</span>
+            </div>
+            <div class="space-y-4">
+                <div>
+                    <div class="flex justify-between text-sm mb-2">
+                        <span>Appointments</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="h-2 bg-slate-200 rounded-full">
+                        <div class="h-2 w-[85%] bg-teal-600 rounded-full"></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex justify-between text-sm mb-2">
+                        <span>Patient Satisfaction</span>
+                        <span>92%</span>
+                    </div>
+                    <div class="h-2 bg-slate-200 rounded-full">
+                        <div class="h-2 w-[92%] bg-teal-600 rounded-full"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Feature -->
+        <div class="mt-5 flex items-center gap-3 bg-teal-600 text-white rounded-2xl p-4">
+            <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center">
+                <i class="fa-solid fa-shield-heart"></i>
+            </div>
+            <div>
+                <p class="font-semibold">AI Powered Healthcare Insights</p>
+                <p class="text-sm text-teal-100">Smart decisions with secure data</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</section>
+
+<!-------------- PLATFORM MODULES----------->
+<section id="features" class="py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Heading -->
+        <div class="mb-14 max-w-3xl">
+            <span class="px-4 py-2 rounded-full bg-teal-100 text-teal-700 font-medium">
+                Platform Modules
+            </span>
+            <h2 class="mt-6 text-4xl md:text-5xl font-bold text-slate-900">
+                Everything Healthcare Teams Need In One Platform
+            </h2>
+            <p class="mt-5 text-lg text-slate-600">
+                MediCare+ combines patient management, analytics, communication, and security into one intelligent healthcare system.
+            </p>
+        </div>
+
+        <!------ Dashboard Layout ----------->
+        <div class="grid lg:grid-cols-12 gap-8">
+
+            <!-- LEFT MODULE MENU -->
+            <div class="lg:col-span-4 bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+                <h3 class="font-bold text-xl mb-6">Core Platform Features</h3>
+
+               
+                <div class="flex items-center gap-4 p-4 rounded-2xl bg-teal-50">
+                    <div class="w-12 h-12 rounded-xl bg-teal-600 flex items-center justify-center">
+                        <i class="fa-solid fa-user-doctor text-white"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold">Care Management</h4>
+                        <p class="text-sm text-slate-500">Patients & doctors</p>
+                    </div>
+                </div>
+
+                
+                <div class="flex items-center gap-4 p-4 mt-4 rounded-2xl hover:bg-slate-50 hover:-translate-y-1 hover:shadow-md transition duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center">
+                        <i class="fa-solid fa-chart-line text-blue-600"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold">Analytics Center</h4>
+                        <p class="text-sm text-slate-500">Smart insights</p>
+                    </div>
+                </div>
+
+              
+                <div class="flex items-center gap-4 p-4 mt-4 rounded-2xl hover:bg-slate-50 transition">
+                    <div class="w-12 h-12 rounded-xl bg-purple-100 flex items-center justify-center">
+                        <i class="fa-solid fa-calendar-check text-purple-600"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold">Scheduling Engine</h4>
+                        <p class="text-sm text-slate-500">Appointments</p>
+                    </div>
+                </div>
+
+                
+                <div class="flex items-center gap-4 p-4 mt-4 rounded-2xl hover:bg-slate-50 transition">
+                    <div class="w-12 h-12 rounded-xl bg-red-100 flex items-center justify-center">
+                        <i class="fa-solid fa-shield-heart text-red-600"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold">Security Layer</h4>
+                        <p class="text-sm text-slate-500">Protected data</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+
+<!-- RIGHT PRODUCT PREVIEW -->
+<div class="lg:col-span-8 bg-slate-950 rounded-3xl p-8 text-white">
+
+    <div class="flex justify-between items-center mb-8">
+        <div>
+            <p class="text-slate-400 text-sm">MediCare+ Dashboard</p>
+            <h3 class="text-3xl font-bold">Healthcare Overview</h3>
+        </div>
+        <div class="w-12 h-12 rounded-xl bg-teal-500/20 flex items-center justify-center">
+            <i class="fa-solid fa-heart-pulse text-teal-400 text-xl"></i>
+        </div>
+    </div>
+
+    <!-------Dashboard Cards--------->
+    <div class="grid md:grid-cols-3 gap-5">
+        <div class="bg-white/10 rounded-2xl p-5 transition duration-300 hover:bg-white/20 hover:-translate-y-2">
+            <p class="text-slate-400 text-sm">Patients</p>
+            <h4 class="text-3xl font-bold mt-3">50K+</h4>
+            <p class="text-teal-400 text-sm mt-2">↑ 12% growth</p>
+        </div>
+
+        <div class="bg-white/10 rounded-2xl p-5 transition duration-300 hover:bg-white/20 hover:-translate-y-2">
+            <p class="text-slate-400 text-sm">Doctors</p>
+            <h4 class="text-3xl font-bold mt-3">120+</h4>
+            <p class="text-teal-400 text-sm mt-2">Verified</p>
+        </div>
+
+        <div class="bg-white/10 rounded-2xl p-5 transition duration-300 hover:bg-white/20 hover:-translate-y-2">
+            <p class="text-slate-400 text-sm">Appointments</p>
+            <h4 class="text-3xl font-bold mt-3">8.5K</h4>
+            <p class="text-teal-400 text-sm mt-2">This month</p>
+        </div>
+    </div>
+
+    <!----------Analytics Preview-------->
+    <div class="mt-8 bg-white/10 rounded-2xl p-6">
+        <div class="flex justify-between mb-5">
+            <h4 class="font-semibold">Healthcare Performance</h4>
+            <span class="text-teal-400 animate-pulse">Live</span>
+        </div>
+
+        <div class="space-y-5">
+            <div>
+                <div class="flex justify-between text-sm mb-2">
+                    <span>Patient Satisfaction</span>
+                    <span>98%</span>
+                </div>
+                <div class="h-2 bg-white/20 rounded-full">
+                    <div class="h-2 w-[98%] bg-teal-400 rounded-full"></div>
+                </div>
+            </div>
+
+            <div>
+                <div class="flex justify-between text-sm mb-2">
+                    <span>System Efficiency</span>
+                    <span>91%</span>
+                </div>
+                <div class="h-2 bg-white/20 rounded-full">
+                    <div class="h-2 w-[91%] bg-teal-400 rounded-full"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</div>
+</section>
+
+<!------why choose--------->
+<section id="doctors" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-14 items-center">
+
+        <!--------left---------->
+        <div class="relative">
+            <div class="absolute inset-0 bg-teal-200 rounded-3xl blur-3xl opacity-30"></div>
+
+            <div class="relative bg-slate-950 rounded-3xl p-8 text-white shadow-2xl transition duration-500 hover:shadow-teal-500/20">
+
+                <div class="flex justify-between items-center mb-8">
+                    <div>
+                        <p class="text-slate-400 text-sm">MediCare+ Security Center</p>
+                        <h3 class="text-2xl font-bold">Trusted Healthcare System</h3>
+                    </div>
+                    <div class="w-12 h-12 rounded-xl bg-teal-500/20 flex items-center justify-center">
+                        <i class="fa-solid fa-shield-heart text-teal-400 text-xl"></i>
+                    </div>
+                </div>
+
+                <!-- Security Stats -->
+                <div class="grid grid-cols-2 gap-5">
+                    <div class="bg-white/10 rounded-2xl p-5">
+                        <p class="text-slate-400 text-sm">Data Protection</p>
+                        <h4 class="text-3xl font-bold mt-3">100%</h4>
+                        <p class="text-teal-400 text-sm mt-2">Encrypted</p>
+                    </div>
+
+                    <div class="bg-white/10 rounded-2xl p-5">
+                        <p class="text-slate-400 text-sm">Healthcare Users</p>
+                        <h4 class="text-3xl font-bold mt-3">50K+</h4>
+                        <p class="text-teal-400 text-sm mt-2">Active Patients</p>
+                    </div>
+                </div>
+
+                <div class="mt-6 bg-white/10 rounded-2xl p-5">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-teal-500/20 flex items-center justify-center">
+                            <i class="fa-solid fa-check text-teal-400"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">System Status: Active</h4>
+                            <p class="text-sm text-slate-400">All healthcare services running smoothly</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    <!--------right--------->
+        <div>
+            <span class="px-4 py-2 rounded-full bg-teal-100 text-teal-700 font-medium">Why Choose Us</span>
+
+            <h2 class="mt-6 text-4xl md:text-5xl font-bold text-slate-900 leading-tight">
+                Built To Deliver Smarter Healthcare
+            </h2>
+
+            <p class="mt-5 text-lg text-slate-600">
+                MediCare+ helps healthcare teams provide faster, safer, and more connected care through one digital platform.
+            </p>
+
+           
+            <div class="mt-10 flex gap-5">
+                <div class="w-14 h-14 rounded-2xl bg-teal-100 flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-user-doctor text-teal-600 text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold">Trusted Healthcare Network</h3>
+                    <p class="mt-2 text-slate-600">
+                        Connect with verified doctors and healthcare professionals through one platform.
+                    </p>
+                </div>
+            </div>
+
+            
+            <div class="mt-7 flex gap-5">
+                <div class="w-14 h-14 rounded-2xl bg-blue-100 flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-lock text-blue-600 text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold">Secure Patient Data</h3>
+                    <p class="mt-2 text-slate-600">
+                        Advanced security keeps sensitive healthcare records protected and organized.
+                    </p>
+                </div>
+            </div>
+
+          
+            <div class="mt-7 flex gap-5">
+                <div class="w-14 h-14 rounded-2xl bg-purple-100 flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-chart-line text-purple-600 text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold">Smart Healthcare Insights</h3>
+                    <p class="mt-2 text-slate-600">
+                        Real-time analytics help organizations make better healthcare decisions.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!-- ------testimonial---------->
+<section class="py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Heading -->
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="px-4 py-2 rounded-full bg-teal-100 text-teal-700 font-medium">Customer Stories</span>
+            <h2 class="mt-6 text-4xl md:text-5xl font-bold text-slate-900">Trusted By Healthcare Professionals</h2>
+            <p class="mt-5 text-lg text-slate-600">See how MediCare+ helps healthcare teams deliver better experiences.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8">
+
+           
+            <div class="lg:col-span-7 bg-slate-950 rounded-3xl p-10 text-white">
+                <div class="flex items-center gap-5">
+                    <img src="images/user3.avif" class="w-16 h-16 rounded-full object-cover">
+                    <div>
+                        <h3 class="text-xl font-bold">Dr. Ahmed Khan</h3>
+                        <p class="text-slate-400">Clinic Director</p>
+                    </div>
+                </div>
+
+                <div class="mt-8">
+                    <div class="text-teal-400 text-2xl mb-5">★★★★★</div>
+                    <p class="text-xl leading-relaxed">"MediCare+ transformed the way we manage patients. Our appointments became faster, records became organized, and our team works more efficiently."</p>
+                </div>
+
+                <div class="mt-10 grid grid-cols-3 gap-5">
+                    <div>
+                        <h4 class="text-3xl font-bold">60%</h4>
+                        <p class="text-sm text-slate-400">Less waiting time</p>
+                    </div>
+                    <div>
+                        <h4 class="text-3xl font-bold">40%</h4>
+                        <p class="text-sm text-slate-400">Faster workflow</p>
+                    </div>
+                    <div>
+                        <h4 class="text-3xl font-bold">24/7</h4>
+                        <p class="text-sm text-slate-400">Support</p>
+                    </div>
+                </div>
+            </div>
+
+           
+            <div class="lg:col-span-5 space-y-8">
+
+                
+                <div class="bg-white rounded-3xl p-7 shadow-sm border border-slate-100 transition duration-300 hover:-translate-y-2 hover:shadow-xl">
+                    <div class="flex items-center gap-4">
+                        <img src="images/user-4.avif" class="w-14 h-14 rounded-full object-cover">
+                        <div>
+                            <h3 class="font-bold">Sarah Malik</h3>
+                            <p class="text-sm text-slate-500">Healthcare Manager</p>
+                        </div>
+                    </div>
+                    <p class="mt-5 text-slate-600">"MediCare+ gives our team complete visibility over patients and daily operations."</p>
+                    <div class="mt-4 text-teal-600">★★★★★</div>
+                </div>
+
+              
+                <div class="bg-white rounded-3xl p-7 shadow-sm border border-slate-100">
+                    <div class="flex items-center gap-4">
+                        <img src="images/user2.avif" class="w-14 h-14 rounded-full object-cover">
+                        <div>
+                            <h3 class="font-bold">Usman Ali</h3>
+                            <p class="text-sm text-slate-500">Hospital Administrator</p>
+                        </div>
+                    </div>
+                    <p class="mt-5 text-slate-600">"The analytics tools help us make smarter decisions and improve patient care."</p>
+                    <div class="mt-4 text-teal-600">★★★★★</div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!---------pricing--------->
+<section id="pricing" class="py-24 bg-slate-950 text-white">
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="text-center mb-16">
+            <span class="px-4 py-2 rounded-full bg-teal-500/20 text-teal-300">Platform Plans</span>
+            <h2 class="mt-6 text-4xl md:text-5xl font-bold">Choose Your Healthcare Platform</h2>
+            <p class="mt-5 text-slate-400 text-lg">Flexible solutions designed for individuals, clinics, and healthcare organizations.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-6">
+
+            <!-------basic---------->
+            <div class="bg-slate-900 border border-slate-800 rounded-3xl p-8 transition duration-300 hover:-translate-y-3 hover:shadow-xl">
+                <div class="flex justify-between">
+                    <h3 class="text-2xl font-bold">Basic</h3>
+                    <i class="fa-solid fa-user text-teal-400"></i>
+                </div>
+                <p class="text-slate-400 mt-3">Personal healthcare access</p>
+                <h4 class="text-4xl font-bold mt-6">Rs 999 <span class="text-base text-slate-400">/month</span></h4>
+
+                <div class="mt-8 space-y-4 text-slate-300">
+                    <p>✓ Patient dashboard</p>
+                    <p>✓ Appointment booking</p>
+                    <p>✓ Digital records</p>
+                </div>
+
+                <button class="mt-8 w-full py-3 rounded-xl border border-teal-500 text-teal-400">Activate Plan</button>
+            </div>
+
+        <!--------professional-------->
+            <div class="bg-gradient-to-b from-teal-600 to-emerald-600 rounded-3xl p-8 scale-105 shadow-2xl transition duration-500 hover:scale-110">
+                <div class="flex justify-between">
+                    <div>
+                        <span class="bg-white text-teal-700 px-3 py-1 rounded-full text-xs font-bold">MOST USED</span>
+                        <h3 class="text-3xl font-bold mt-4">Professional</h3>
+                    </div>
+                    <i class="fa-solid fa-chart-line text-2xl"></i>
+                </div>
+                <p class="mt-3 text-teal-100">Complete clinic management system</p>
+                <h4 class="text-4xl font-bold mt-6">Rs 2499 <span class="text-base">/month</span></h4>
+
+                <div class="mt-8 space-y-4">
+                    <p>✓ Smart analytics dashboard</p>
+                    <p>✓ Doctor management</p>
+                    <p>✓ Patient insights</p>
+                    <p>✓ Priority support</p>
+                </div>
+
+                <button class="mt-8 w-full py-3 rounded-xl bg-white text-teal-700 font-semibold">Launch Platform</button>
+            </div>
+
+            <!-- --enterprice-------->
+            <div class="bg-slate-900 border border-slate-800 rounded-3xl p-8">
+                <div class="flex justify-between">
+                    <h3 class="text-2xl font-bold">Enterprise</h3>
+                    <i class="fa-solid fa-hospital text-teal-400"></i>
+                </div>
+                <p class="text-slate-400 mt-3">Hospital & healthcare networks</p>
+                <h4 class="text-4xl font-bold mt-6">Custom</h4>
+
+                <div class="mt-8 space-y-4 text-slate-300">
+                    <p>✓ Multi-hospital management</p>
+                    <p>✓ Advanced security</p>
+                    <p>✓ Custom integrations</p>
+                </div>
+
+                <button class="mt-8 w-full py-3 rounded-xl bg-white text-slate-900">Contact Team</button>
+            </div>
+
+        </div>
+
+        <!------dashbrd preview---------->
+        <div class="mt-16 bg-slate-900 rounded-3xl border border-slate-800 p-8">
+            <div class="flex flex-col md:flex-row justify-between gap-6">
+                <div>
+                    <p class="text-slate-400">Current Platform Status</p>
+                    <h3 class="text-2xl font-bold mt-2">MediCare+ System Active</h3>
+                </div>
+
+                <div class="flex gap-6">
+                    <div>
+                        <p class="text-slate-400 text-sm">Patients</p>
+                        <h4 class="text-2xl font-bold">50K+</h4>
+                    </div>
+                    <div>
+                        <p class="text-slate-400 text-sm">Doctors</p>
+                        <h4 class="text-2xl font-bold">120+</h4>
+                    </div>
+                    <div>
+                        <p class="text-slate-400 text-sm">Security</p>
+                        <h4 class="text-2xl font-bold">100%</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!------faq-------------->
+<section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-12">
+
+        <!-----left---------->
+        <div class="lg:col-span-4">
+            <span class="px-4 py-2 rounded-full bg-teal-100 text-teal-700 font-medium">Knowledge Center</span>
+            <h2 class="mt-6 text-4xl font-bold text-slate-900">Frequently Asked Questions</h2>
+            <p class="mt-5 text-slate-600 leading-relaxed">
+                Everything you need to know about MediCare+ healthcare solutions, security, and services.
+            </p>
+
+            <div class="mt-8 p-6 rounded-3xl bg-slate-950 text-white">
+                <div class="w-12 h-12 rounded-xl bg-teal-500/20 flex items-center justify-center">
+                    <i class="fa-solid fa-headset text-teal-400"></i>
+                </div>
+                <h3 class="mt-5 text-xl font-bold">Need More Help?</h3>
+                <p class="mt-2 text-slate-400">Our support team is available to answer your questions.</p>
+                <button class="mt-5 px-5 py-3 rounded-xl bg-teal-600 hover:bg-teal-500 transition">Contact Support</button>
+            </div>
+        </div>
+
+    <!----right------>
+        <div class="lg:col-span-8 space-y-5">
+
+          
+            <div class="p-6 rounded-2xl border border-slate-200 hover:shadow-lg hover:-translate-y-1 transition duration-300">
+                <div class="flex justify-between items-center">
+                    <h3 class="text-lg font-bold">How does MediCare+ improve healthcare management?</h3>
+                    <i class="fa-solid fa-plus text-teal-600"></i>
+                </div>
+                <p class="mt-3 text-slate-600">
+                    MediCare+ connects patients, doctors, and healthcare teams through one digital platform for easier management.
+                </p>
+            </div>
+
+            <div class="p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
+                <div class="flex justify-between items-center">
+                    <h3 class="text-lg font-bold">Is patient data secure on the platform?</h3>
+                    <i class="fa-solid fa-plus text-teal-600"></i>
+                </div>
+                <p class="mt-3 text-slate-600">
+                    Yes, the platform uses secure systems to protect sensitive healthcare information.
+                </p>
+            </div>
+
+            
+            <div class="p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
+                <div class="flex justify-between items-center">
+                    <h3 class="text-lg font-bold">Can doctors manage appointments online?</h3>
+                    <i class="fa-solid fa-plus text-teal-600"></i>
+                </div>
+                <p class="mt-3 text-slate-600">
+                    Doctors can manage schedules, appointments, and patient interactions through the dashboard.
+                </p>
+            </div>
+
+           
+            <div class="p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
+                <div class="flex justify-between items-center">
+                    <h3 class="text-lg font-bold">Does MediCare+ support hospitals?</h3>
+                    <i class="fa-solid fa-plus text-teal-600"></i>
+                </div>
+                <p class="mt-3 text-slate-600">
+                    Yes, enterprise plans provide solutions for hospitals and healthcare organizations.
+                </p>
+            </div>
+
+          
+            <div class="p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
+                <div class="flex justify-between items-center">
+                    <h3 class="text-lg font-bold">Can patients access healthcare remotely?</h3>
+                    <i class="fa-solid fa-plus text-teal-600"></i>
+                </div>
+                <p class="mt-3 text-slate-600">
+                    Patients can access appointments, records, and digital healthcare services from anywhere.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-----contct----------->
+<section id="contact" class="py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+        <!------left---------->
+            <div>
+                <span class="px-4 py-2 rounded-full bg-teal-100 text-teal-700 font-medium">Get In Touch</span>
+                <h2 class="mt-6 text-4xl md:text-5xl font-bold text-slate-900">
+                    Ready To Transform Healthcare?
+                </h2>
+                <p class="mt-5 text-lg text-slate-600">
+                    Talk with our healthcare specialists and discover how MediCare+ can improve your organization.
+                </p>
+
+                <!-- ----Contact Details--------->
+                <div class="mt-10 space-y-6">
+                    <div class="flex gap-5">
+                        <div class="w-14 h-14 rounded-2xl bg-teal-100 flex items-center justify-center">
+                            <i class="fa-solid fa-location-dot text-teal-600 text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold">Address</h3>
+                            <p class="text-slate-600"> Gulberg, Lahore, Pakistan</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-5">
+                        <div class="w-14 h-14 rounded-2xl bg-blue-100 flex items-center justify-center">
+                            <i class="fa-solid fa-envelope text-blue-600 text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold">Email</h3>
+                            <p class="text-slate-600">medicareplus@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-5">
+                        <div class="w-14 h-14 rounded-2xl bg-purple-100 flex items-center justify-center">
+                            <i class="fa-solid fa-phone text-purple-600 text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold">Phone</h3>
+                            <p class="text-slate-600">+92 300 1234567</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-----right------------>
+            <div class="bg-white rounded-3xl p-8 shadow-xl border border-slate-100 transition duration-500 hover:shadow-2xl">
+                <h3 class="text-2xl font-bold">Request A Demo</h3>
+                <p class="mt-2 text-slate-600">Our team will contact you shortly.</p>
+
+                <form class="mt-8 space-y-5">
+                    <div class="grid md:grid-cols-2 gap-5">
+                        <input type="text" placeholder="Your Name" class="w-full px-5 py-4 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-teal-500">
+                        <input type="email" placeholder="Email Address" class="w-full px-5 py-4 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-teal-500">
+                    </div>
+
+                    <input type="text" placeholder="Company / Organization" class="w-full px-5 py-4 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-teal-500">
+
+                    <textarea rows="4" placeholder="Tell us about your healthcare needs" class="w-full px-5 py-4 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-teal-500"></textarea>
+
+                    <button class="w-full py-4 rounded-xl bg-teal-600 text-white font-semibold hover:bg-teal-700 transition">
+                        Send Request
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!---------footer---------->
+<footer class="bg-slate-950 text-white pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+        <!-----compny info--------->
+            <div>
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-xl bg-teal-600 flex items-center justify-center">
+                        <i class="fa-solid fa-heart-pulse text-white text-xl"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold">MediCare+</h2>
+                </div>
+
+                <p class="mt-5 text-slate-400 leading-relaxed">
+                    A smart healthcare SaaS platform connecting patients, doctors, and organizations through technology.
+                </p>
+
+                <!------socil-------->
+                <div class="flex gap-4 mt-6">
+                    <a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-teal-600 hover:scale-110 transition duration-300">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-teal-600 transition">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+                    <a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-teal-600 transition">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-teal-600 transition">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!------quick links------->
+            <div>
+                <h3 class="text-lg font-bold">Quick Links</h3>
+                <ul class="mt-5 space-y-3 text-slate-400">
+                    <li class="hover:text-teal-400 transition">Home</li>
+                    <li class="hover:text-teal-400 transition">Features</li>
+                    <li class="hover:text-teal-400 transition">Pricing</li>
+                    <li class="hover:text-teal-400 transition">Testimonials</li>
+                    <li class="hover:text-teal-400 transition">Contact</li>
+                </ul>
+            </div>
+
+        <!---------resources-------->
+            <div>
+                <h3 class="text-lg font-bold">Resources</h3>
+                <ul class="mt-5 space-y-3 text-slate-400">
+                    <li class="hover:text-teal-400 transition">Healthcare Blog</li>
+                    <li class="hover:text-teal-400 transition">Documentation</li>
+                    <li class="hover:text-teal-400 transition">Support Center</li>
+                    <li class="hover:text-teal-400 transition">Privacy Policy</li>
+                    <li class="hover:text-teal-400 transition">Security</li>
+                </ul>
+            </div>
+
+        <!------contact--------->
+            <div>
+                <h3 class="text-lg font-bold">Contact</h3>
+                <ul class="mt-5 space-y-4 text-slate-400">
+                    <li class="flex gap-3">
+                        <i class="fa-solid fa-location-dot text-teal-400"></i>
+                        Lahore, Pakistan
+                    </li>
+                    <li class="flex gap-3">
+                        <i class="fa-solid fa-envelope text-teal-400"></i>
+                        medicareplus@gmail.com
+                    </li>
+                    <li class="flex gap-3">
+                        <i class="fa-solid fa-phone text-teal-400"></i>
+                        +92 300 1234567
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        
+        <div class="border-t border-white/10 mt-12 pt-6 text-center text-slate-400">
+            <p>© 2026 MediCare+. All Rights Reserved.</p>
+            <p class="mt-2 text-sm">Built with Tailwind CSS</p>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>
